@@ -1,0 +1,43 @@
+<!doctype html><html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Банк идей — личный канал</title><style>*{box-sizing:border-box}body{margin:0;font:16px/1.5 system-ui,-apple-system,'Segoe UI',Roboto,sans-serif;background:#FBFAF6;color:#17262D}header{padding:26px 20px 12px;border-bottom:1px solid #E4E0D6}h1{margin:0 0 6px;font-size:26px}.sub{color:#5b6b73;font-size:14px}main{max-width:1100px;margin:0 auto;padding:18px}button{font:inherit;cursor:pointer;border:1px solid #E4E0D6;background:#fff;border-radius:10px;padding:7px 12px}button:hover{border-color:#B8471C;color:#B8471C}button.on{background:#17262D;color:#fff;border-color:#17262D}input{font:inherit;padding:8px 10px;border:1px solid #E4E0D6;border-radius:10px;background:#fff}
+.toolbar{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:12px}.toolbar input{flex:1;min-width:200px}
+.chips{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:14px}.chip{border:1px solid #E4E0D6;background:#fff;border-radius:999px;padding:6px 12px;font-size:14px}.chip.on{background:#17697F;color:#fff;border-color:#17697F}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:12px}
+.card{background:#fff;border:1px solid #E4E0D6;border-radius:14px;padding:14px;display:flex;flex-direction:column;gap:8px}
+.card h3{margin:0;font-size:15px}.card p{margin:0;font-size:14px;color:#3c4c53}
+.cat{font-size:12px;padding:2px 8px;border-radius:999px;background:#eef3f1;color:#2b4d44;align-self:flex-start}
+.row{display:flex;gap:8px;margin-top:auto}.row button{font-size:13px;padding:5px 9px}
+.add{display:flex;gap:8px;flex-wrap:wrap;margin:8px 0 16px}
+.add input{flex:1;min-width:160px}
+.copied{color:#2E7D5B;font-size:12px}
+</style></head><body><header><h1>Банк идей — личный канал</h1><div class="sub">50 идей не только про математику. Ищи, фильтруй, добавляй свои — и забирай в личный канал.</div></header>
+<main>
+<div class="chips" id="chips"></div>
+<div class="add"><input id="ni" placeholder="Своя идея..."><input id="nc" placeholder="категория" style="max-width:140px"><button id="na">Добавить</button></div>
+<div class="toolbar"><input id="q" placeholder="Поиск по идеям..."><span id="cnt" style="font-size:14px;color:#5b6b73;align-self:center"></span></div>
+<div class="grid" id="grid"></div>
+</main>
+<script>
+var BASE=[["Ним против робота","игра","Кучки камней, робот играет по стратегии XOR, после партии показывает, где ты ошибся."],["Крестики-нолики 5×5 против бота","игра","Минимакс на большом поле: робот считает варианты сам."],["Взвешивания: фальшивая монета","игра","9 монет, чашечные весы, робот отвечает «тяжелее/легче» и объясняет шаги."],["Переливания","игра","Две кружки, налить ровно N литров; робот подсказывает или мешает."],["Гора камней 1–3","игра","Кто берёт последний — победил; робот держит кратное 4."],["Шашки-уголки против бота","игра","Маленькая доска, бот играет по оценке позиции."],["Угадай число","игра","Робот загадал 1–100; считает твои шаги и сравнивает с оптимальными."],["Бычки и коровы с роботом","игра","Робот ведёт свою статистику и подсказывает стратегию."],["Лягушки","игра","Переставить лягушек местами на минном поле ограничений."],["Морской бой","игра","Робот со своей стратегией обстрела; покажи, как он думает."],["Математическая дуэль","игра","Робот и ты решаете задачи одинаковой сложности — кто быстрее."],["Мем-постеры из формул","творчество","Вводишь фразу → карточка с формулой и картинкой."],["Комикс «Математик против ошибок»","творчество","Самиздат в PDF, 10–12 страниц."],["Сайт «Красивые узоры»","творчество","Спирограф с экспортом PNG и печатью."],["Музыка из чисел π","творчество","Каждая цифра — нота, получится мелодия."],["Словарь хороших слов","творчество","Личный сайт с любимыми цитатами и задачами."],["Планировщик проекта","творчество","Задачи, дедлайны, диаграмма Ганта, всё офлайн."],["Карта района: где математика","творчество","Точки: витражи, арки, паркеты, орнаменты."],["Коллаж из чертежей","творчество","Автоматический коллаж для стены кабинета."],["Плеер для учёбы","творчество","Помодоро + музыка + счётчик отвлеканий."],["Трекер привычек","творчество","Награды-значки и график недели."],["Личный дашборд","творчество","Сколько задач решил за неделю, график, серия."],["Ролик «Теорема Пифагора за 60 секунд»","видео","Озвучка, субтитры, 60 секунд."],["Анимация «Золотое сечение в природе»","видео","От цветка к самоподобию."],["Подкаст «Задачка с учителем»","видео","3 выпуска по 5 минут."],["Видео-разбор моих олимпиадных задач","видео","Голосовое пояснение поверх чертежа."],["Озвучка параграфа в mp3","видео","Любимый учебный текст в удобный audio."],["Клон голоса для озвучки","видео","Своим голосом читать задачи."],["Клип «Уравнение под музыку»","видео","Анимация с синхронизацией."],["Telegram-бот расписания","бот","Напоминает, что сегодня, и скидывает домашку."],["Бот-архив ссылок","бот","Кидаешь ссылку → сохраняет с тегом и описанием."],["Бот «зарядка для ума»","бот","Короткая задача в личку раз в день."],["Дискорд-бот для класса","бот","Опросы, напоминания, табло."],["Скрипт «разбери папку»","утилита","Сортирует скачанные файлы по предметам."],["Скрипт проверки битых ссылок","утилита","Находит мёртвые ссылки в моём сайте."],["Телеграм-канал «идеи»","бот","Бот публикует то, что я ему скинул."],["Дайджест почты за день","утилита","Что важного пришло."],["Какой почерк легче распознать","эксперимент","Мини-эксперимент с OCR."],["Сколько шагов решает судоку","эксперимент","Быстродействие простого решателя."],["Цвет и внимание","эксперимент","Какой цвет кнопки быстрее замечается."],["20 решений одной теоремы","эксперимент","Собрать 20 доказательств теоремы Пифагора."],["Шифр Цезаря и частотный анализ","эксперимент","Взломать свой же шифр."],["Случайность честной монеты","эксперимент","Миллион подбрасываний и статистика."],["Сайт класса","школа","Новости, расписание, фотоархив, общая доска."],["Виртуальный тур по кабинету","школа","Онлайн-тур по кабинету математики."],["Стенгазета месяца","школа","Задачи и ответы для всего класса."],["Онлайн-викторина для классного часа","школа","Большая кнопка старт, команды, счёт."],["Календарь «Олимпиады месяца»","школа","Для всей параллели."],["Банк задач от учеников","школа","Придумали сами, с проверкой."],["Портфолио класса","школа","Каждый ученик — своя карточка."]];
+var custom=JSON.parse(localStorage.getItem('idea-board-custom')||'[]');
+var all=BASE.concat(custom);
+var cats=['все',...new Set(all.map(function(x){return x[1];}))];
+var cat='все';
+var chipsEl=document.getElementById('chips');
+function renderChips(){chipsEl.innerHTML='';cats.forEach(function(c){var b=document.createElement('button');b.className='chip'+(c===cat?' on':'');b.textContent=c;b.onclick=function(){cat=c;render();};chipsEl.appendChild(b);});}
+function render(){
+ renderChips();
+ var q=document.getElementById('q').value.trim().toLowerCase();
+ var list=all.filter(function(x){return (cat==='все'||x[1]===cat)&&(!q||x[0].toLowerCase().includes(q)||x[2].toLowerCase().includes(q));});
+ document.getElementById('cnt').textContent='Идей: '+list.length+' из '+all.length;
+ var g=document.getElementById('grid');g.innerHTML='';
+ list.forEach(function(x,i){
+   var d=document.createElement('div');d.className='card';
+   d.innerHTML='<span class="cat">'+x[1]+'</span><h3>'+x[0]+'</h3><p>'+x[2]+'</p><div class="row"><button class="copy">В канал</button></div>';
+   d.querySelector('.copy').onclick=function(){var txt=x[0]+' — '+x[2];if(navigator.clipboard)navigator.clipboard.writeText(txt);var b=d.querySelector('.copy');b.textContent='Скопировано ✓';setTimeout(function(){b.textContent='В канал';},1400);};
+   g.appendChild(d);
+ });
+}
+document.getElementById('na').onclick=function(){var a=document.getElementById('ni').value.trim(),c=document.getElementById('nc').value.trim()||'своё';if(!a)return;custom.push([a,c,'Своя идея, добавлено '+new Date().toLocaleDateString('ru-RU')]);localStorage.setItem('idea-board-custom',JSON.stringify(custom));all=BASE.concat(custom);cats=['все',...new Set(all.map(function(x){return x[1];}))];document.getElementById('ni').value='';document.getElementById('nc').value='';render();};
+document.getElementById('q').oninput=render;
+render();
+</script></body></html>
