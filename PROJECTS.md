@@ -274,6 +274,19 @@
 
 ---
 
+
+## 54. Производная
+- **Сайт:** https://dimastar07.github.io/proizvodnaya/
+- **GitHub:** https://github.com/DimaStar07/proizvodnaya
+- **Что внутри:** Интуитивный смысл, таблица производных, касательная на графике, 4 задачи.
+
+## 55. Модальные глаголы
+- **Сайт:** https://dimastar07.github.io/modalnye/
+- **GitHub:** https://github.com/DimaStar07/modalnye
+- **Что внутри:** can, must, should, may — таблица + тренажёр 6 вопросов.
+
+---
+
 ---
 
 ## Проверка (30.12.2026)
