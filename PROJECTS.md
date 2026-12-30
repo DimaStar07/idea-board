@@ -183,6 +183,19 @@
 
 ---
 
+
+## 40. Проценты — практика
+- **Сайт:** https://dimastar07.github.io/procenty/
+- **GitHub:** https://github.com/DimaStar07/procenty
+- **Что внутри:** Скидки, наценка, сложные проценты — 8 задач.
+
+## 41. Масштаб и карты
+- **Сайт:** https://dimastar07.github.io/masshtab/
+- **GitHub:** https://github.com/DimaStar07/masshtab
+- **Что внутри:** Калькулятор расстояний (слайдер + масштаб), 4 задачи.
+
+---
+
 ---
 
 ## Проверка (30.12.2026)
