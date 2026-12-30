@@ -136,6 +136,19 @@
 
 ---
 
+
+## 33. Тепловые явления
+- **Сайт:** https://dimastar07.github.io/teplitca/
+- **GitHub:** https://github.com/DimaStar07/teplitca
+- **Что внутри:** Q=cmΔT, график нагревания, 4 задачи.
+
+## 34. Орфография — диктанты
+- **Сайт:** https://dimastar07.github.io/orografiya/
+- **GitHub:** https://github.com/DimaStar07/orografiya
+- **Что внутри:** 10 заданий на пре-/при-, НЕ, приставки с проверкой.
+
+---
+
 ---
 
 ## Проверка (30.12.2026)
