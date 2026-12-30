@@ -209,6 +209,19 @@
 
 ---
 
+
+## 44. Динамика
+- **Сайт:** https://dimastar07.github.io/dinamika/
+- **GitHub:** https://github.com/DimaStar07/dinamika
+- **Что внутри:** Три закона Ньютона, симуляция F и m на слайдерах, 4 задачи.
+
+## 45. Словарный запас (английский)
+- **Сайт:** https://dimastar07.github.io/angliyskiy-slovar/
+- **GitHub:** https://github.com/DimaStar07/angliyskiy-slovar
+- **Что внутри:** 5 тематических групп (30 слов) + тренажёр перевода.
+
+---
+
 ---
 
 ## Проверка (30.12.2026)
