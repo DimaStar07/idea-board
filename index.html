@@ -9,6 +9,29 @@
 .add{display:flex;gap:8px;flex-wrap:wrap;margin:8px 0 16px}
 .add input{flex:1;min-width:160px}
 .copied{color:#2E7D5B;font-size:12px}
+</style>
+<style id="dark-theme">
+:root{color-scheme:dark}
+body{background:#0a0e1a;color:#e6ebf5}
+header{border-bottom:1px solid #1e293b;background:radial-gradient(90% 120% at 50% 0%,#131c33 0%,#0a0e1a 60%)}
+h1{background:linear-gradient(90deg,#3b82f6,#8b5cf6,#3b82f6);background-size:200% auto;-webkit-background-clip:text;background-clip:text;color:transparent;animation:shine 6s linear infinite}
+@keyframes shine{to{background-position:200% center}}
+.sub{color:#94a3b8}
+button{background:#141b2d;border:1px solid #1e293b;color:#e6ebf5;border-radius:12px;transition:border-color .18s ease,transform .18s ease,box-shadow .18s ease}
+button:hover{border-color:#3b82f6;color:#93c5fd;transform:translateY(-2px);box-shadow:0 8px 20px -10px rgba(59,130,246,.5)}
+button.on{background:linear-gradient(135deg,#3b82f6,#8b5cf6);color:#fff;border-color:transparent}
+input{background:#141b2d;border:1px solid #1e293b;color:#e6ebf5;border-radius:12px}
+input::placeholder{color:#64748b}
+input:focus{outline:none;border-color:#3b82f6;box-shadow:0 0 0 3px rgba(59,130,246,.2)}
+.chip{background:#141b2d;border:1px solid #1e293b;color:#94a3b8}
+.chip.on{background:linear-gradient(135deg,#3b82f6,#8b5cf6);color:#fff;border-color:transparent}
+.card{background:#141b2d;border:1px solid #1e293b;border-radius:12px;transition:transform .18s ease,border-color .18s ease,box-shadow .18s ease}
+.card:hover{border-color:#3b82f6;transform:translateY(-3px);box-shadow:0 10px 30px -10px rgba(59,130,246,.45)}
+.card h3{color:#e6ebf5}
+.card p{color:#94a3b8}
+.cat{background:rgba(139,92,246,.16);color:#c4b5fd}
+#cnt{color:#94a3b8!important}
+.copied{color:#4ade80}
 </style></head><body><header><h1>Банк идей — личный канал</h1><div class="sub">50 идей не только про математику. Ищи, фильтруй, добавляй свои — и забирай в личный канал.</div></header>
 <main>
 <div class="chips" id="chips"></div>
