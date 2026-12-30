@@ -196,6 +196,19 @@
 
 ---
 
+
+## 42. Времена глаголов (английский)
+- **Сайт:** https://dimastar07.github.io/angliyskiy-vremena/
+- **GitHub:** https://github.com/DimaStar07/angliyskiy-vremena
+- **Что внутри:** 8 времён: схемы, маркеры, тренажёр 8 вопросов.
+
+## 43. Кинематика
+- **Сайт:** https://dimastar07.github.io/kinematika/
+- **GitHub:** https://github.com/DimaStar07/kinematika
+- **Что внутри:** Формулы, графики v(t) на слайдерах, 4 задачи.
+
+---
+
 ---
 
 ## Проверка (30.12.2026)
