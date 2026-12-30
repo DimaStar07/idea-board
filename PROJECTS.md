@@ -157,6 +157,19 @@
 
 ---
 
+
+## 36. Дробно-рациональные уравнения
+- **Сайт:** https://dimastar07.github.io/drobnye/
+- **GitHub:** https://github.com/DimaStar07/drobnye
+- **Что внутри:** ОДЗ, метод решения, 4 задачи с проверкой.
+
+## 37. Касательные и секущие
+- **Сайт:** https://dimastar07.github.io/kasatelnaya/
+- **GitHub:** https://github.com/DimaStar07/kasatelnaya
+- **Что внутри:** PT²=PA·PB, интерактив на Canvas, 3 задачи.
+
+---
+
 ---
 
 ## Проверка (30.12.2026)
