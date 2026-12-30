@@ -1,0 +1,48 @@
+<!doctype html><html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Каталог 100 проектов — нейросети в обучении</title>
+<style>
+*{box-sizing:border-box}body{margin:0;font:16px/1.5 system-ui,-apple-system,'Segoe UI',Roboto,sans-serif;background:#FBFAF6;color:#17262D}
+header{padding:26px 20px 12px;border-bottom:1px solid #E4E0D6}h1{margin:0 0 6px;font-size:26px}.sub{color:#5b6b73;font-size:14px}
+main{max-width:980px;margin:0 auto;padding:18px}
+.tabs{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:14px}
+button{font:inherit;cursor:pointer;border:1px solid #E4E0D6;background:#fff;border-radius:10px;padding:7px 12px}
+button:hover{border-color:#B8471C;color:#B8471C}button.on{background:#17262D;color:#fff;border-color:#17262D}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:12px}
+.card{background:#fff;border:1px solid #E4E0D6;border-radius:12px;padding:12px 14px}
+.card b{display:block;font-size:15px;margin-bottom:4px}.card .d{font-size:14px;color:#5b6b73}
+.cat{font-size:20px;margin:22px 0 10px;color:#17697F}
+.score{font-size:14px;color:#5b6b73;margin:6px 0 12px}
+</style></head><body>
+<header><h1>Каталог 100 проектов — нейросети в обучении</h1><div class="sub">100 идей учебных сайтов и инструментов. 14 из них уже собраны и опубликованы — ссылка «Открыть» ведёт на живой сайт.</div></header>
+<main><div class="tabs" id="tabs"></div><div id="content"></div></main>
+<script src="catalog100.js"></script>
+<script>
+var LIVE={
+ 'Почему это работает':'https://dimastar07.github.io/pochemu-rabotaet/',
+ 'Олимпиадный архив':'https://dimastar07.github.io/olymp-archive/',
+ 'Задача дня':'https://dimastar07.github.io/zadacha-dnya/',
+ 'Задачник с чертежами':'https://dimastar07.github.io/geo-zadachnik/',
+ 'Живые теоремы':'https://dimastar07.github.io/zhivye-teoremy/',
+ 'Многогранники 3D':'https://dimastar07.github.io/mnogogranniki/',
+ 'Орнаменты':'https://dimastar07.github.io/ornamenty/',
+ 'Тени и проекции':'https://dimastar07.github.io/teni-proekcii/',
+ 'Найди ошибку в решении':'https://dimastar07.github.io/naydi-oshibku/',
+ 'Физика 9: формулы и тренажёр':'https://dimastar07.github.io/fizika9/',
+ 'Химия 9: таблица и задачи':'https://dimastar07.github.io/himiya9/',
+ 'Английские глаголы':'https://dimastar07.github.io/angliyskiy9/',
+ 'Русские правила':'https://dimastar07.github.io/russkiy9/',
+ 'Бот задача дня':'https://dimastar07.github.io/bot-zadacha-dnya/'
+};
+var tabs=document.getElementById('tabs'),content=document.getElementById('content');
+var cats=window.CATALOG100.cats;var cur=0;
+function renderTabs(){tabs.innerHTML='';cats.forEach(function(c,i){var b=document.createElement('button');b.textContent=c[0]+' ('+c[1].length+')';b.className=(i===cur?'on':'');b.onclick=function(){cur=i;render();};tabs.appendChild(b);});}
+function render(){renderTabs();var c=content;c.innerHTML='';
+ var n=cats[cur][1].length;
+ var sc=document.createElement('div');sc.className='score';sc.innerHTML='Всего в каталоге: <b>100</b> проектов · категория «'+cats[cur][0]+'»: '+n;c.appendChild(sc);
+ var g=document.createElement('div');g.className='grid';
+ cats[cur][1].forEach(function(it){var card=document.createElement('div');card.className='card';
+  var live=LIVE[it[0]];
+  card.innerHTML='<b>'+it[0]+'</b><div class="d">'+it[1]+'</div>'+(live?'<div style="margin-top:6px"><a href="'+live+'" target="_blank" style="color:#17697F;font-size:13px">→ Открыть живой сайт</a></div>':'');
+  g.appendChild(card);});
+ c.appendChild(g);}
+render();
+</script></body></html>
