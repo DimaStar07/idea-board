@@ -170,6 +170,19 @@
 
 ---
 
+
+## 38. История математики
+- **Сайт:** https://dimastar07.github.io/istoriya-matematiki/
+- **GitHub:** https://github.com/DimaStar07/istoriya-matematiki
+- **Что внутри:** Таймлайн 19 событий: от Египта до нейросетей.
+
+## 39. Площади фигур
+- **Сайт:** https://dimastar07.github.io/ploshchadi/
+- **GitHub:** https://github.com/DimaStar07/ploshchadi
+- **Что внутри:** 8 формул площадей + 8 задач с проверкой.
+
+---
+
 ---
 
 ## Проверка (30.12.2026)
