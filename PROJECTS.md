@@ -235,6 +235,19 @@
 
 ---
 
+
+## 48. Геометрические преобразования
+- **Сайт:** https://dimastar07.github.io/preobrazovaniya/
+- **GitHub:** https://github.com/DimaStar07/preobrazovaniya
+- **Что внутри:** Поворот, отражение, сдвиг, гомотетия — интерактив на слайдерах.
+
+## 49. Текстовые задачи
+- **Сайт:** https://dimastar07.github.io/tekstovye-zadachi/
+- **GitHub:** https://github.com/DimaStar07/tekstovye-zadachi
+- **Что внутри:** Движение, работа, смеси — 8 задач с уравнениями.
+
+---
+
 ---
 
 ## Проверка (30.12.2026)
