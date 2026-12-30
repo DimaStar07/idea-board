@@ -261,6 +261,19 @@
 
 ---
 
+
+## 52. Неравенства
+- **Сайт:** https://dimastar07.github.io/neravenstva/
+- **GitHub:** https://github.com/DimaStar07/neravenstva
+- **Что внутри:** Свойства неравенств, 4 задачи с проверкой.
+
+## 53. Пассивный залог
+- **Сайт:** https://dimastar07.github.io/passive/
+- **GitHub:** https://github.com/DimaStar07/passive
+- **Что внутри:** Формулы пассива во всех временах + тренажёр 6 вопросов.
+
+---
+
 ---
 
 ## Проверка (30.12.2026)
