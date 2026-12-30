@@ -222,6 +222,19 @@
 
 ---
 
+
+## 46. Химические реакции
+- **Сайт:** https://dimastar07.github.io/himicheskie-reakcii/
+- **GitHub:** https://github.com/DimaStar07/himicheskie-reakcii
+- **Что внутри:** 4 типа реакций, уравнения, 4 задачи по уравнению.
+
+## 47. Пунктуация
+- **Сайт:** https://dimastar07.github.io/punktuaciya/
+- **GitHub:** https://github.com/DimaStar07/punktuaciya
+- **Что внутри:** Запятые в сложных предложениях — 8 вопросов с объяснением.
+
+---
+
 ---
 
 ## Проверка (30.12.2026)
