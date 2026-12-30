@@ -70,5 +70,28 @@
 ## 14. Идеи (записи)
 - Локально: C:\Users\staro\.config\opencode\ideas\liked-projects.md — отобранные идеи из списка 100.
 
+
+## 23. Подобиe треугольников
+- **Сайт:** https://dimastar07.github.io/podobnie/
+- **GitHub:** https://github.com/DimaStar07/podobnie
+- **Что внутри:** 3 признака подобия, масштаб-слайдер (k), задачи с проверкой.
+
+## 24. Вероятность и статистика
+- **Сайт:** https://dimastar07.github.io/veroyatnost/
+- **GitHub:** https://github.com/DimaStar07/veroyatnost
+- **Что внутри:** Формулы вероятностей, эксперименты с монетой и кубиком, 7 задач.
+
+## 25. Функции и графики
+- **Сайт:** https://dimastar07.github.io/grafiki/
+- **GitHub:** https://github.com/DimaStar07/grafiki
+- **Что внутри:** y=kx+b, y=ax², y=k/x на слайдерах, свойства графиков.
+
+## 26. Физика: задачи с чертежами
+- **Сайт:** https://dimastar07.github.io/fizika-zadachi/
+- **GitHub:** https://github.com/DimaStar07/fizika-zadachi
+- **Что внутри:** 8 задач с SVG-рисунками и решением по шагам.
+
+---
+
 ---
 Сделано: 14 сайтов · 0 внешних зависимостей · проверено HTTP 200 без авторизации 29.12.2026.
